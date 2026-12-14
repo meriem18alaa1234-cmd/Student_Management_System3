@@ -1,5 +1,5 @@
 Student Management System
-Project Status:Initial
+Project Status:Reviewed
 This project manages student records.
 Develoloped by : Team1_Alaa_Meriem.
 Feature 1:Search student by ID.
